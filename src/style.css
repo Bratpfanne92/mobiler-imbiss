@@ -242,6 +242,14 @@ h1 em {
     display: block;
     margin: 25px
 }
+/* Kontakt: telefonszám mobilon egy sorban */
+@media (max-width: 600px) {
+  .contact a[href^="tel:"] {
+    font-size: clamp(1rem, 4.5vw, 1.25rem);
+    white-space: nowrap;
+    margin: 18px 0;
+  }
+}
 
 footer {
     background: #111;
