@@ -226,30 +226,6 @@ h1 em {
     font-weight: 800
 }
 
-.search {
-    display: grid;
-    grid-template-columns: 1.5fr .5fr;
-    gap: 6vw
-}
-
-.search p {
-    font-size: 1.08rem;
-    line-height: 1.75;
-    max-width: 850px
-}
-
-.search aside {
-    background: var(--yellow);
-    padding: 40px;
-    align-self: center;
-    transform: rotate(2deg);
-    font-size: 1.2rem
-}
-
-.search aside strong {
-    font-size: 1.7rem
-}
-
 .contact {
     padding: 6rem 7vw;
     background: var(--yellow);
@@ -280,8 +256,7 @@ footer {
     }
 
     .heroGrid,
-    .black,
-    .search {
+    .black {
         grid-template-columns: 1fr
     }
 
@@ -481,4 +456,235 @@ footer {
     max-height: 220px;
     object-fit: cover;
   }
+}
+
+/* =======================================================
+   STELLPLATZ: fester Standort BAUAKTIV, Bad Nenndorf
+   Komponentenspezifisch benannt, aber in globaler style.css
+   ======================================================= */
+.stellplatz {
+    padding: 5.5rem 7vw;
+    background: #111;
+    color: #fff;
+}
+
+.stellplatz-container {
+    width: 100%;
+    max-width: 1180px;
+    margin-inline: auto;
+}
+
+.stellplatz-intro {
+    max-width: 850px;
+    margin-bottom: 2rem;
+}
+
+.stellplatz-eyebrow,
+.stellplatz-card-eyebrow {
+    color: var(--yellow);
+    font-weight: 900;
+    letter-spacing: .12em;
+    font-size: .79rem;
+}
+
+.stellplatz-intro h2 {
+    font-size: clamp(2.4rem, 5.5vw, 4.7rem);
+    line-height: 1.06;
+    letter-spacing: -.035em;
+    margin: .25em 0 .35em;
+    overflow-wrap: anywhere;
+}
+
+.stellplatz-intro h2 span {
+    display: block;
+    color: var(--yellow);
+}
+
+.stellplatz-lead {
+    color: #e2e2e2;
+    line-height: 1.7;
+    font-size: clamp(1rem, 1.6vw, 1.15rem);
+}
+
+.stellplatz-photo {
+    position: relative;
+    margin: 0 0 2rem;
+}
+
+.stellplatz-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: cover;
+    border: 7px solid #fff;
+    box-shadow: 10px 10px 0 var(--yellow);
+}
+
+.stellplatz-photo-label {
+    position: absolute;
+    bottom: 1.4rem;
+    left: 1.3rem;
+    max-width: calc(100% - 2.6rem);
+    padding: .8rem 1.2rem;
+    background: var(--yellow);
+    color: #111;
+    font-weight: 900;
+    transform: rotate(-1.5deg);
+}
+
+.stellplatz-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem;
+}
+
+.stellplatz-info-card {
+    min-width: 0;
+    background: #1d1d1d;
+    border: 1px solid #383838;
+    padding: 1.7rem;
+    border-radius: 12px;
+}
+
+.stellplatz-card-eyebrow {
+    margin: 0 0 .8rem;
+    font-size: .74rem;
+}
+
+.stellplatz-info-card h3 {
+    margin: 0 0 1.1rem;
+    font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+    line-height: 1.25;
+}
+
+.stellplatz-info-card address {
+    display: flex;
+    flex-direction: column;
+    gap: .3rem;
+    font-style: normal;
+    line-height: 1.6;
+    color: #e2e2e2;
+}
+
+.stellplatz-hours {
+    margin: 0;
+}
+
+.stellplatz-hours > div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .45rem 1.2rem;
+    padding: .45rem 0;
+    border-bottom: 1px solid #3c3c3c;
+}
+
+.stellplatz-hours > div:last-child {
+    border-bottom: 0;
+}
+
+.stellplatz-hours dt,
+.stellplatz-hours dd {
+    margin: 0;
+}
+
+.stellplatz-hours dd {
+    color: var(--yellow);
+    font-weight: 900;
+}
+
+.stellplatz-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 0 1.6rem;
+    border-bottom: 1px solid #393939;
+}
+
+.stellplatz-bottom h3 {
+    margin: 0 0 .5rem;
+    font-size: 1.6rem;
+}
+
+.stellplatz-bottom p {
+    max-width: 700px;
+    margin: 0;
+    color: #ddd;
+    line-height: 1.65;
+}
+
+.stellplatz-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    flex-shrink: 0;
+    min-height: 50px;
+    padding: .9rem 1.4rem;
+    background: var(--yellow);
+    color: #111;
+    font-weight: 900;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.stellplatz-button:hover {
+    background: #ffcd52;
+    transform: translateY(-2px);
+}
+
+.stellplatz-button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+.stellplatz-catering {
+    margin: 1.5rem 0 0;
+    padding: .4rem 0 .4rem 1rem;
+    border-left: 4px solid var(--yellow);
+    color: #dedede;
+    line-height: 1.7;
+}
+
+.stellplatz-catering strong {
+    color: #fff;
+}
+
+@media (max-width: 760px) {
+    .stellplatz {
+        padding: 4rem 6vw;
+    }
+
+    .stellplatz-info {
+        grid-template-columns: 1fr;
+    }
+
+    .stellplatz-photo img {
+        max-height: none;
+    }
+
+    .stellplatz-photo-label {
+        position: static;
+        max-width: none;
+        transform: none;
+        padding: .8rem 1rem;
+        text-align: center;
+    }
+
+    .stellplatz-bottom {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .stellplatz-button {
+        align-self: stretch;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stellplatz-button {
+        transition: none;
+    }
 }
