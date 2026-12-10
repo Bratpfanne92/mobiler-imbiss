@@ -30,8 +30,9 @@ export default function Hero() {
         </section>
         <div className="heroPhoto">
           <img
-            src="assets/grill.jpg"
-            alt="Frisch gegrillte Fleischspezialitäten"
+            src="/assets/hero.jpg"
+            alt="Mobiler Imbisswagen für Feiern, Firmenfeste und Veranstaltungen"
+            fetchPriority="high"
           />
           <span>
             Lecker.
