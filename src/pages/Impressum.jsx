@@ -8,7 +8,7 @@ export default function Impressum() {
       <h2>Diensteanbieter</h2>
       <address>
         Antonio Malatesta<br />
-        Rotrehre 2<br />
+        Rotrehre 9<br />
         31542 Bad Nenndorf<br />
         Deutschland
       </address>
