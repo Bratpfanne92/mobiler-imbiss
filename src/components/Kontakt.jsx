@@ -9,7 +9,7 @@ export default function Kontakt() {
       </h2>
       <a href="tel:+4917679950696">☎ +49 176 79950696</a>
       <p>
-        Für Anfragen, Reservierungen und Hinweise zu einem neuen Stellplatz.
+        Für Anfragen, Reservierungen und Hinweise.
       </p>
     </section>
   );
